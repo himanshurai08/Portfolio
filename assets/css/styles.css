@@ -1,0 +1,705 @@
+/*=============== GOOGLE FONT ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/*=============== RESET & GLOBAL ===============*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #1a1a2e, #0a0a0a);
+  color: #f5f5f5;
+  transition: background 0.6s ease;
+}
+
+img {
+  width: 100%;
+  display: block;
+  user-select: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+section {
+  padding: 100px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/*=============== HEADER ===============*/
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  z-index: 1000;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+
+.nav__logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #b48bff;
+}
+
+.nav__menu {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav__link {
+  color: #ccc;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav__link:hover,
+.nav__link.active-link {
+  color: #b48bff;
+}
+
+/*=============== HOME ===============*/
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1a1a1f 0%, #0a0a0a 100%);
+  padding-top: 120px;
+}
+
+.home__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.home__greeting {
+  font-size: 1.2rem;
+  color: #b48bff;
+  margin-bottom: 0.5rem;
+}
+
+.home__name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.home__profession {
+  font-size: 1.3rem;
+  color: #b48bff;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.home__social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.home__social a {
+  color: #fff;
+  font-size: 1.4rem;
+  transition: 0.3s;
+}
+
+.home__social a:hover {
+  color: #b48bff;
+}
+
+.home__cv {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.8rem;
+  background: #b48bff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.home__cv:hover {
+  background: #9a6fff;
+}
+
+/*=============== IMAGE & GLOW ===============*/
+.home__img {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-top: 3rem;
+}
+
+.home__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.home__glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(180, 139, 255, 0.45) 0%, rgba(180, 139, 255, 0) 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(60px);
+  z-index: 1;
+}
+
+/*=============== SECTION TITLES ===============*/
+.section__title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.section__title span {
+  color: #b48bff;
+}
+
+/*=============== ABOUT ===============*/
+.about__description {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto;
+  color: #ccc;
+  font-size: 1rem;
+}
+
+/*=============== PROJECTS ===============*/
+.project__item {
+  background: #141414;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(180, 139, 255, 0.1);
+  transition: 0.3s;
+}
+
+.project__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(180, 139, 255, 0.2);
+}
+
+.projects__title {
+  font-size: 1.2rem;
+  color: #b48bff;
+}
+
+.projects__subtitle {
+  color: #fff;
+  font-weight: 600;
+  margin: 0.4rem 0;
+}
+
+.projects__description {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #b48bff;
+}
+
+.swiper-pagination-bullet {
+  background: #b48bff;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/*=============== WORK ===============*/
+.work__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+}
+
+.work__item {
+  background: #141414;
+  padding: 1.8rem;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.work__item:hover {
+  border-color: #b48bff;
+}
+
+.work__title {
+  color: #b48bff;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.work__subtitle {
+  color: #fff;
+  font-weight: 500;
+}
+
+.work__year {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 0.7rem;
+}
+
+.work__description {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+/*=============== SERVICES ===============*/
+.services__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 2rem;
+}
+
+.service__item {
+  background: #141414;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+.service__item:hover {
+  border-color: #b48bff;
+}
+
+.services__title {
+  font-size: 1.2rem;
+  color: #b48bff;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.services__description {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+
+/*=============== CONTACT SOCIALS CENTER ===============*/
+.contact__socials {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.contact__title {
+  color: #b48bff;
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.contact__links--center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Style for each social link icon */
+.contact__link {
+  color: #ffffff;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+}
+
+/* Purple glow hover effect */
+.contact__link:hover {
+  color: #b48bff;
+  text-shadow: 0 0 10px #b48bff, 0 0 20px #b48bff, 0 0 30px #b48bff;
+  transform: scale(1.1);
+}
+/*=============== CONTACT ICONS CENTERED ===============*/
+.contact__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact__links--center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.contact__links--center i {
+  font-size: 2rem;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.contact__links--center i:hover {
+  color: #b48bff;
+  transform: scale(1.2);
+}
+/*=============== CARD GLOW BORDER EFFECT ===============*/
+.project__item,
+.service__item {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #101010, #141414);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project__item::before,
+.service__item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 2px;
+  background: linear-gradient(90deg, #b48bff, #6a4cff, #b48bff);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project__item:hover::before,
+.service__item:hover::before {
+  opacity: 1;
+}
+
+.project__item:hover,
+.service__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(180, 139, 255, 0.25);
+}
+
+
+/*=============== FOOTER ===============*/
+.footer {
+  background: #0a0a0a;
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer__copy {
+  color: #999;
+  font-size: 0.95rem;
+}
+
+.footer__copy span {
+  color: #b48bff;
+  font-weight: 600;
+}
+
+.footer__year {
+  color: #777;
+  margin-top: 0.4rem;
+}
+
+/*=============== RESPONSIVE ===============*/
+@media (max-width: 768px) {
+  .home__name {
+    font-size: 2.4rem;
+  }
+
+  .home__img {
+    width: 180px;
+    height: 180px;
+  }
+
+  section {
+    padding: 70px 0;
+  }
+}
+
+/*=============== PROJECTS SECTION (FINAL CLEAN VERSION) ===============*/
+.projects {
+  position: relative;
+  padding: 4rem 0;
+  overflow-x: hidden;
+  background: transparent;
+}
+
+.projects__container {
+  position: relative;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+  overflow: hidden;
+}
+
+/* Swiper setup */
+.swiper {
+  overflow: visible !important;
+}
+
+.swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+/* Project card styling */
+.swiper-slide.project__item {
+  flex-shrink: 0;
+  width: 320px;
+  min-height: 260px;
+  background: #1a1a1a;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(180, 139, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.swiper-slide.project__item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(180, 139, 255, 0.25);
+}
+
+/* Project title & subtitle */
+.projects__title {
+  font-size: 1.2rem;
+  color: #b48bff;
+  margin-bottom: 0.5rem;
+}
+
+.projects__subtitle {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+.projects__description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* View Project Button */
+/* Patch injected for fixing unclickable project buttons */
+
+.project__item,
+.swiper-slide {
+  position: relative;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.project__btn {
+  position: relative;
+  z-index: 60 !important;
+  pointer-events: auto !important;
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background: #b48bff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.project__btn:hover {
+  background: #9a6fff;
+  transform: translateY(-3px);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  z-index: 40;
+}
+
+/* Swiper Navigation Buttons */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #b48bff !important;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(10, 10, 10, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  transition: background 0.3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(180, 139, 255, 0.3);
+}
+
+
+
+/* Pagination Dots */
+.swiper-pagination-bullet {
+  background: #b48bff !important;
+  opacity: 0.7;
+}
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .swiper-slide.project__item {
+    width: 85%;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+  }
+
+  .projects__container {
+    width: 95%;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* === FIX: Ensure last project is visible and Swiper has proper width === */
+.projects__container .swiper {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.projects__container .swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.swiper-slide.project__item {
+  flex-shrink: 0;
+  width: 320px;
+  margin-right: 30px; /* space between slides */
+}
+
+.swiper-pagination {
+  position: relative;
+  bottom: -10px;
+}
+
+.swiper-pagination-bullet {
+  background: #b48bff !important;
+}
+
+/*=============== PROJECTS SWIPER WORKING FIX ===============*/
+.projects {
+  padding: 4rem 0;
+  overflow-x: hidden;
+}
+
+.projects__swiper {
+  position: relative;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.swiper-slide.project__item {
+  flex-shrink: 0;
+  width: 320px;
+  background: #1a1a1a;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(180, 139, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.swiper-slide.project__item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(180, 139, 255, 0.25);
+}
+
+/* Controls */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #b48bff !important;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(10, 10, 10, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+}
+
+.swiper-pagination-bullet {
+  background: #b48bff !important;
+}
+
+@media (max-width: 768px) {
+  .swiper-slide.project__item {
+    width: 85%;
+  }
+}
